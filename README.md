@@ -5,7 +5,8 @@
 ### WordPress Publisher · CMS Content Specialist · Content Quality Assurance Engineer
 📍 Noida, India
 
-[![Live Flagship App](https://img.shields.io/badge/Live_App-Publishing_QA_Hub-6366f1?style=for-the-badge&logo=render&logoColor=white)](https://publishing-qa-hub-0033.onrender.com/)
+[![Live Flagship App](https://img.shields.io/badge/Live_App-Publishing_QA_Hub-6366f1?style=for-the-badge&logo=render&logoColor=white)](https://publishing-qa.onrender.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-06b6d4?style=for-the-badge&logo=render&logoColor=white)](https://sachin-gupta-portfolio.onrender.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sachin_Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachin-gupta-62329b170)
 [![Email](https://img.shields.io/badge/Email-sg359786%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sg359786@gmail.com)
 
@@ -29,9 +30,9 @@ I bridge **high-volume digital publishing** and **automated quality engineering*
 
 ---
 
-### Featured Flagship Tool — [Publishing QA Hub](https://publishing-qa-hub-0033.onrender.com/)
+### Featured Flagship Tool — [Publishing QA Hub](https://publishing-qa.onrender.com/)
 
-> **Live Demo:** [https://publishing-qa-hub-0033.onrender.com/](https://publishing-qa-hub-0033.onrender.com/)
+> **Live Demo:** [https://publishing-qa.onrender.com/](https://publishing-qa.onrender.com/)
 
 A unified, self-contained web app that merges **Blog QA Checker** and **Framecheck** image auditing into a single pre-publish command center:
 
